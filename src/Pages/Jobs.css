@@ -1,0 +1,32 @@
+.jobs-container {
+  width: 500px;
+  margin: auto;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.jobs-container input {
+  width: 100%;
+  padding: 10px;
+}
+
+.home-btn{
+    margin-bottom: 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.85rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+    transition: transform 0.15s, background-color 0.2s;
+}
+.home-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+.home-btn:active {
+    transform: translateY(0);
+}

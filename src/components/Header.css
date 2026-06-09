@@ -1,0 +1,39 @@
+nav {
+    background-color: #bacce8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 5%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.btn{
+    background-color: rgb(215, 235, 250);
+    border-radius: 25px;
+    background-color: #f1f5f9;
+    color: #475569;
+    border: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.btn:hover {
+    background-color: #ffe4e6;
+    color: #e11d48; /* Soft red tint on hover */
+}
+
+.logo {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #ec2906; /* Royal Blue */
+    letter-spacing: -0.5px;
+}
+.header-links{
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+  
+    
+}
